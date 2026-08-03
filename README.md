@@ -125,7 +125,7 @@ student-marks-prediction/
 
 ## 👨‍💻 Author
 
-**Thulasi**
+**Thulasi Ranganathan V**
 
 B.Tech Information Technology Student
 
